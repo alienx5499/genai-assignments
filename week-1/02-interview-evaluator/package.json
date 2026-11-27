@@ -1,0 +1,34 @@
+{
+  "name": "02-interview-evaluator",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System built with Express and LangChain ChatGoogle following DDD & Clean Architecture",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/**/*.test.js",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "check": "biome check --write ."
+  },
+  "keywords": [
+    "langchain",
+    "gemini",
+    "express",
+    "ddd",
+    "interview-evaluator"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.17",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.8"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9"
+  }
+}
