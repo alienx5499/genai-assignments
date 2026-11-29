@@ -1,0 +1,12 @@
+Smart Expense Assistant listening on port 7105 (model: gemini-3.5-flash-lite)
+[Tool: get_total_expenses] invoked
+Expense agent completed; tools executed: get_total_expenses
+[Tool: get_category_expenses] category="food"
+Expense agent completed; tools executed: get_category_expenses
+[Tool: get_expense_breakdown] invoked
+[Tool: get_budget_status] proposedAmount=none
+Expense agent completed; tools executed: get_expense_breakdown, get_budget_status
+[Tool: get_budget_status] proposedAmount=8000
+Expense agent completed; tools executed: get_budget_status
+[Tool: get_category_expenses] category="rent"
+Expense agent completed; tools executed: get_category_expenses
