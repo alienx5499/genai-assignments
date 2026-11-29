@@ -1,0 +1,36 @@
+{
+  "name": "04-university-helpdesk",
+  "version": "1.0.0",
+  "description": "AI University Helpdesk Agent built with Express, LangChain createAgent, ChatGoogle, and Zod following DDD & Clean Architecture",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/**/*.test.js",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "check": "biome check --write ."
+  },
+  "keywords": [
+    "langchain",
+    "gemini",
+    "zod",
+    "express",
+    "ddd",
+    "helpdesk"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.17",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.8",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9"
+  }
+}
