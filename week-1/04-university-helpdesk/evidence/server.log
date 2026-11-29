@@ -1,0 +1,13 @@
+University Helpdesk Agent listening on port 7104 (model: gemini-3.5-flash-lite)
+[Tool: get_university_information] requested topic="library"
+Helpdesk agent completed; tools executed: get_university_information
+[Tool: get_university_information] requested topic="fees"
+Helpdesk agent completed; tools executed: get_university_information
+[Tool: get_university_information] requested topic="attendance"
+Helpdesk agent completed; tools executed: get_university_information
+[Tool: get_university_information] requested topic="examination"
+[Tool: get_university_information] requested topic="fees"
+Helpdesk agent completed; tools executed: get_university_information, get_university_information
+Helpdesk agent completed; tools executed: none
+[Tool: get_university_information] requested topic="scholarship"
+Helpdesk agent completed; tools executed: get_university_information
