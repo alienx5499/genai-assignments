@@ -1,0 +1,23 @@
+Shopping Advisor Agent listening on port 7106 (model: gemini-3.5-flash-lite)
+[Tool: search_product] productName="MacBook Air"
+Shopping agent completed; tools executed: search_product
+[Tool: search_product] productName="Dell Inspiron"
+Shopping agent completed; tools executed: search_product
+[Tool: filter_products] category="laptop" maxPrice=60000 minRamGB=16
+Shopping agent completed; tools executed: filter_products
+[Tool: search_product] productName="ASUS Vivobook"
+Shopping agent completed; tools executed: search_product, tavily_search
+Shopping agent completed; tools executed: none
+[Tool: filter_products] category="laptop" maxPrice=60000 minRamGB=none
+[Tool: filter_products] category="accessories" maxPrice=60000 minRamGB=none
+[Tool: calculate_bundle_cost] items=3 budget=60000
+[Tool: calculate_bundle_cost] items=2 budget=60000
+Shopping agent completed; tools executed: filter_products, filter_products, calculate_bundle_cost, calculate_bundle_cost
+Shopping Advisor Agent listening on port 7106 (model: gemini-3.5-flash-lite)
+[Tool: search_product] productName="ASUS Vivobook"
+Shopping agent completed; tools executed: search_product, tavily_search
+[Tool: filter_products] category="laptop" maxPrice=60000 minRamGB=none
+[Tool: filter_products] category="accessories" maxPrice=none minRamGB=none
+[Tool: calculate_bundle_cost] items=2 budget=60000
+[Tool: calculate_bundle_cost] items=2 budget=60000
+Shopping agent completed; tools executed: filter_products, filter_products, calculate_bundle_cost, calculate_bundle_cost
