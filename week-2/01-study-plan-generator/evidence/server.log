@@ -1,0 +1,8 @@
+MongoDB connected: w2_study
+API listening on 7201
+STEP 1: API key configured
+STEP 2: LangChain model initialized
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 3533ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 2870ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1716ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 4050ms
