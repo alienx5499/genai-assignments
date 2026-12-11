@@ -1,0 +1,9 @@
+MongoDB connected: w2_interview
+API listening on 7202
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1471ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1541ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1700ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1488ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 503 in 1608ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1151ms
+[model-call] POST generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent -> 200 in 1499ms
